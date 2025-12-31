@@ -85,19 +85,26 @@ cmake ..
 cmake --build .
 ```
 
-### Alternative: Direct Build
-If you have the cmake-build-debug directory configured:
+### Alternative: Using IDE Build Directory
+If you're using an IDE (like CLion) that has already configured the cmake-build-debug directory:
 ```bash
 cd cmake-build-debug
+# If using Ninja (default for many IDEs)
+ninja
+# Or if using Make
 make
 ```
 
 ## 🎮 Usage
 
 ### Running the Application
-After building, run the executable:
+After building, run the executable from the build directory:
 ```bash
+# On Linux/macOS
 ./gestionTournoi
+
+# On Windows
+gestionTournoi.exe
 ```
 
 ### Main Menu Navigation
